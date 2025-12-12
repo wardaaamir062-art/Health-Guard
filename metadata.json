@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HealthGuard",
+  "description": "A comprehensive health management PWA featuring medication tracking, medical records, emergency SOS, and AI-powered health insights using Gemini models.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
